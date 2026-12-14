@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork Cicli 2</title>
+</head>
+<body>
+
+    <h1>Selfwork Cicli 2</h1>
+
+    <script>
+        let sommaDispari = 0;
+        let contaDispari = 0;
+
+        for (let i = 1; i <= 20; i++) {
+            if (i % 2 == 0) {
+                console.log(i);
+            } else {
+                sommaDispari = sommaDispari + i;
+                contaDispari = contaDispari + 1;
+            }
+        }
+
+        let media = sommaDispari / contaDispari;
+
+        console.log("La media dei numeri dispari è " + media);
+    </script>
+
+</body>
+</html>
